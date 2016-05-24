@@ -27,6 +27,10 @@ sudo chmod a+rwx /var/log/KVH
 
 Using the node:
 1. Start ROS core
-```roscore```
+```
+roscore
+```
 2. Start node
-```roslaunch kvh_1775 kvh_1775.launch```
+```
+roslaunch kvh_1775 kvh_1775.launch
+```
