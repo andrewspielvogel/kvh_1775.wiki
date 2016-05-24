@@ -10,7 +10,8 @@ Installation:
 ```git clone https://github.com/andrewspielvogel/kvh_1775.git```
 5. `cd` into the top level of your ROS workspace and run:
 ```catkin_make```
-6. Create a location for the log file storage. Or to use default make a KVH log directory in `/var/log/` and give proper permissions:
+6. Create a location for the log file storage. 
+Or to use default make a KVH log directory in `/var/log/` and give proper permissions
 ```sudo mkdir /var/log/KVH```
 ```sudo chmod a+rwx /var/log/KVH```
 
